@@ -45,6 +45,16 @@ entries:
   grpc-service:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-18T07:55:27.417493969Z"
+    description: A Helm chart for Kubernetes
+    digest: e9b6907ded80a27140c53bff837a2788a79acb67c81b1afcc591eef7342e995f
+    name: grpc-service
+    type: application
+    urls:
+    - https://github.com/hamropatro/helm-charts/releases/download/grpc-service-0.3.14/grpc-service-0.3.14.tgz
+    version: 0.3.14
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-11-04T05:49:55.536142067Z"
     description: A Helm chart for Kubernetes
     digest: b5048ae8d7d9914b6691a3e5492b03035420d43cce56b4562807f4c2f8974b4e
@@ -210,6 +220,16 @@ entries:
   service:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-18T07:55:27.672171081Z"
+    description: A Helm chart for Kubernetes
+    digest: 023ca25e4f3308a37063643da87c233c12ed47f430afdce7c15a3c63fea43e45
+    name: service
+    type: application
+    urls:
+    - https://github.com/hamropatro/helm-charts/releases/download/service-0.3.16/service-0.3.16.tgz
+    version: 0.3.16
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-10-13T18:06:45.257889481Z"
     description: A Helm chart for Kubernetes
     digest: 42eaaf6fcbae133b5d06aaff1251344fdd5e824b42f6e23e2d7158544af12194
@@ -315,6 +335,16 @@ entries:
   web-service:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-18T07:55:27.933938722Z"
+    description: A Helm chart for Kubernetes
+    digest: 76d423e001ba54d84ebcbf9a7bac502427532bf9886504c10e2a4112ae4dd7c1
+    name: web-service
+    type: application
+    urls:
+    - https://github.com/hamropatro/helm-charts/releases/download/web-service-0.3.11/web-service-0.3.11.tgz
+    version: 0.3.11
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-10-13T14:35:49.936801357Z"
     description: A Helm chart for Kubernetes
     digest: 96b2bf33701cb73f26d9a794c71e6e18459ddb16cf4dbdc19dbfc401b9cf561f
@@ -383,4 +413,4 @@ entries:
     urls:
     - https://github.com/hamropatro/helm-charts/releases/download/web-service-0.3.4/web-service-0.3.4.tgz
     version: 0.3.4
-generated: "2026-11-04T05:49:55.536184681Z"
+generated: "2026-12-18T07:55:27.934001065Z"
